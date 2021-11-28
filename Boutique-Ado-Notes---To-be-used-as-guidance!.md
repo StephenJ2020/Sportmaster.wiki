@@ -1,1 +1,9 @@
-test
+[Pg1](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg1.jpg)  
+[Pg2](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg2.jpg)  
+[Pg3](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg3.jpg)  
+[Pg4](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg4.jpg)  
+[Pg5](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg5.jpg)  
+[Pg6](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg6.jpg)  
+[Pg7](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg7.jpg)  
+[Pg8](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg8.jpg)  
+[Pg9](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg9.jpg)  
