@@ -1,4 +1,6 @@
-[Pg1](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg1.jpg) - Initial set-up and installations!   
+## Initial set-up and installations!  
+[Pg1](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg1.jpg) - Initial set-up and installations!  
+## Allauth settings & mkdir static   
 [Pg2](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg2.jpg) - Allauth settings & mkdir static | mkdir media | mkdir static/css ! 
    * [Allauths template update](https://github.com/StephenJ2020/Sportmaster/blob/main/static/wiki/Pg2-update-allauth.png)  
    * Use this entry instead: cp -r /workspace/.pip-modules/lib/python3.8/site-packages/allauth/templates/* ./templates/allauth  
