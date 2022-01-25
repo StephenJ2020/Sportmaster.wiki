@@ -5,6 +5,7 @@
   
 ## Review App:  
  * Django E Commerce Product Review Comment Rating:   https://www.youtube.com/watch?v=OvTs8BMLb7o&t=166s  
+ * Jose A Dianes - Building a Review Website: https://www.codementor.io/@jadianes/get-started-with-django-building-recommendation-review-app-du107yb1a  
   
 
 ## Debugging Django errors:  
